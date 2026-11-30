@@ -1,11 +1,11 @@
 {
  "schema": "digest-status/1",
- "at": "2026-11-27T11:43:17+08:00",
- "cut": "27.11.2026",
+ "at": "2026-11-30T09:36:54+08:00",
+ "cut": "30.11.2026",
  "rev": null,
  "result": "none",
  "note": "ключевых событий нет",
  "file": null,
- "map_commit": "7be7d5d3cf38e441253d02a3126fb49ea5798882",
- "run": "https://github.com/luxtendebant-ux/Sanctions_map_v.2.0/actions/runs/45935759790"
+ "map_commit": "344891740eb19f4eedb916aaace2bd09aa6b4b1d",
+ "run": "https://github.com/luxtendebant-ux/Sanctions_map_v.2.0/actions/runs/46335879494"
 }
